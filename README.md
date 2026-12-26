@@ -187,3 +187,21 @@ This snapshot is released under [FSL-1.1-MIT](LICENSE) (each version converts to
 MIT two years after its release). Knockoff is no longer developed as an
 open-source project: active work happens in a private repository, and future
 versions are not published here.
+
+
+## Quick Start
+
+Get knockoff up and running in under 5 minutes:
+
+```bash
+# Clone
+git clone https://github.com/AndersRiventh/knockoff.git && cd knockoff
+
+# Build
+./mvnw package -DskipTests
+
+# Run
+java -jar target/knockoff.jar
+```
+
+Open http://localhost:8080 in your browser. Done!
